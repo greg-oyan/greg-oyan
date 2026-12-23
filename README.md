@@ -1,6 +1,6 @@
 # Greg Oyan
 
-Operations research analyst who builds working software with AI tooling. I'm not a software engineer — and that's the point. Everything here is evidence for one claim: **the wall between thinking and building is collapsing.** Domain expertise plus AI tooling can now carry an idea from concept to deployed software without an engineering team.
+[Greg Oyan](https://greg-oyan.github.io/) · AI and analytics consultant in San Diego. I build software with AI tools and write [The Good Return](https://gregoryoyan.substack.com/).
 
 I spend my days on AI strategy and analytics — training teams, designing agent workflows, and translating between technical and business audiences. I spend my nights shipping the things below.
 
@@ -22,10 +22,10 @@ Background: operations research and strategic finance across energy, fintech, an
 
 ## Writing
 
-I write **[The Good Return](https://substack.com/@gregoyan)** — essays on stewardship, work, and meaning. Longer-form interactive writing lives in [Assumptions_Essay](https://github.com/greg-oyan/Assumptions_Essay) and [the-pauline-witness](https://github.com/greg-oyan/the-pauline-witness).
+I write **[The Good Return](https://gregoryoyan.substack.com/)** — essays on stewardship, work, and meaning. Longer-form interactive writing lives in [Assumptions_Essay](https://github.com/greg-oyan/Assumptions_Essay) and [the-pauline-witness](https://github.com/greg-oyan/the-pauline-witness).
 
 ## Connect
 
-📍 San Diego · [LinkedIn](https://www.linkedin.com/in/gregory-oyan/) · [Substack](https://substack.com/@gregoyan)
+📍 San Diego · [LinkedIn](https://www.linkedin.com/in/gregory-oyan-27150a110/) · [Substack](https://substack.com/@gregoyan)
 
 *Open to conversations about AI strategy, agent workflows, and where domain experts fit in an AI-saturated world.*
