@@ -2,6 +2,8 @@
 
 [Greg Oyan](https://greg-oyan.github.io/) · AI and analytics consultant in San Diego. I build software with AI tools and write [The Good Return](https://gregoryoyan.substack.com/).
 
+Former competitive rapper — public speaking is the through-line.
+
 ## Try it
 
 - [Lunar Gateway](https://greg-oyan.github.io/lunar-gateway/): a 3D simulation of NASA's Lunar Gateway, built from public material, with linked cost, schedule and risk explorers.
@@ -18,11 +20,7 @@
 
 - [The Pauline Witness](https://greg-oyan.github.io/the-pauline-witness/): a guide to what Paul taught, starting with the letters scholars most widely agree he wrote.
 - [The Prophetic Timeline](https://github.com/greg-oyan/prophetic_timeline): an interactive timeline of 42 biblical events, each with its scripture references. Source only, no live site yet.
-- [Project Echoes](https://github.com/greg-oyan/project-echoes): a research toolkit that compares Bible passages in Hebrew, Aramaic and Greek to find possible connections. Source only, no live site yet.
-
-## Writing
-
-I write **[The Good Return](https://gregoryoyan.substack.com/)** — essays on stewardship, work, and meaning.
+- [Project Echoes](https://greg-oyan.github.io/projects/project-echoes/): a research toolkit that compares Bible passages in Hebrew, Aramaic and Greek to find possible connections.
 
 ## Connect
 
