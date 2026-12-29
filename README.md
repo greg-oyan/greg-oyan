@@ -6,7 +6,7 @@ I spend my days on AI strategy and analytics — training teams, designing agent
 
 ## What I build
 
-**🛰️ [lunar-gateway](https://github.com/greg-oyan/lunar-gateway)** — A 3D orbital simulation of NASA's Lunar Gateway plus five linked web apps (WBS, cost, schedule, risk, contract docs) built from a 142-page public NASA document. Presented live to ~100 people at AICamp San Diego. **[Live demo →](https://greg-oyan.github.io/lunar-gateway/)**
+**🛰️ [lunar-gateway](https://github.com/greg-oyan/lunar-gateway)** — A 3D orbital simulation of NASA's Lunar Gateway plus five linked web apps (WBS, cost, schedule, risk, contract docs) built from a 142-page public NASA document. **[Live demo →](https://greg-oyan.github.io/lunar-gateway/)**
 
 **⚖️ [decision-engine](https://github.com/greg-oyan/decision-engine)** — A Decision Friction Engine: forces System 2 thinking before consequential decisions, then tracks your forecast calibration over time. Built on superforecasting research.
 
